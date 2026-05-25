@@ -1,0 +1,310 @@
+<!-- Devriz Consultation Flow - Astra Theme Compatible Code -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<div class="devriz-astra-home">
+<style>
+:root{
+  --yellow:#EAA911;--yellow-light:#FFF3CC;--yellow-dark:#C98F00;--black:#000;--white:#fff;
+  --grey-light:#F6F6F6;--grey-border:#E5E5E5;--grey-text:#666;--cream:#FBFAF7;
+  --shadow-sm:0 2px 12px rgba(0,0,0,.07);--shadow-md:0 4px 24px rgba(0,0,0,.10);
+  --radius-sm:12px;--radius-md:20px;--radius-lg:26px;--font:'Poppins',sans-serif;
+  --transition:.25s cubic-bezier(.4,0,.2,1)
+}
+.devriz-astra-home,.devriz-astra-home *{box-sizing:border-box}
+body .devriz-astra-home{font-family:var(--font)!important;width:100%!important;max-width:100%!important;overflow-x:hidden!important;background:var(--cream)!important;color:var(--black);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.ast-container,.site-content .ast-container,.entry-content,.wp-block-html,.wp-block-group,.wp-site-blocks{max-width:100%!important;width:100%!important;padding-left:0!important;padding-right:0!important;margin-left:0!important;margin-right:0!important}
+.entry-content>*{max-width:100%!important}.entry-title,.ast-page-builder-template .entry-header{display:none!important}
+.devriz-astra-home img{max-width:100%!important;display:block;height:auto}.devriz-astra-home button{cursor:pointer;font-family:var(--font)!important;border:none;outline:none}.devriz-astra-home input,.devriz-astra-home textarea,.devriz-astra-home select{font-family:var(--font)!important;outline:none;border:none}.devriz-astra-home p{margin-bottom:0!important}.devriz-astra-home a{text-decoration:none;color:inherit}
+.devriz-astra-home .container{width:100%;max-width:1180px!important;margin:0 auto!important;padding:0 16px!important}
+.section-tag{display:inline-block;background:var(--yellow-light);color:var(--yellow-dark);font-size:12px;font-weight:600;letter-spacing:.8px;text-transform:uppercase;padding:5px 14px;border-radius:50px;margin-bottom:12px}
+.section-title{font-size:clamp(22px,5vw,32px);font-weight:700;line-height:1.3;color:var(--black)}.section-sub{font-size:15px;color:var(--grey-text);margin-top:8px;line-height:1.6}
+.btn-primary,.btn-outline,.back-btn,.voice-btn,.wa-btn{font-family:var(--font)!important}
+.btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--yellow);color:var(--black);font-weight:700;font-size:15px;padding:15px 28px;border-radius:50px;min-height:52px;transition:var(--transition);box-shadow:0 4px 16px rgba(234,169,17,.35);white-space:nowrap}
+.btn-primary:hover{background:var(--yellow-dark);transform:translateY(-1px);box-shadow:0 6px 24px rgba(234,169,17,.45)}.btn-primary:active{transform:scale(.97)}
+.btn-outline{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:transparent;color:var(--black);font-weight:600;font-size:14px;padding:12px 24px;border-radius:50px;min-height:48px;transition:var(--transition);border:2px solid var(--grey-border)}.btn-outline:hover{background:var(--yellow)!important;border-color:var(--yellow)!important;color:#fff!important}.btn-outline:hover *{color:#fff!important;-webkit-text-fill-color:#fff!important}
+.consult-section{padding:48px 0 60px;background:var(--cream)}.consult-header{text-align:center;margin-bottom:32px}.consult-wrap{max-width:760px;margin:0 auto}
+.progress-bar-wrap{background:var(--white);border-radius:var(--radius-lg);padding:18px 24px;box-shadow:var(--shadow-sm);border:1px solid var(--grey-border);margin-bottom:18px}.progress-label{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-size:13px;font-weight:600;color:var(--grey-text)}.progress-label .step-label{color:var(--black);font-weight:700;font-size:14px}.progress-track{height:6px;background:var(--grey-light);border-radius:50px;overflow:hidden}.progress-fill{height:100%;background:linear-gradient(90deg,var(--yellow) 0%,#F5C842 100%);border-radius:50px;transition:width .5s cubic-bezier(.4,0,.2,1);box-shadow:0 2px 8px rgba(234,169,17,.4)}.progress-steps{display:flex;gap:6px;margin-top:12px}.ps-dot{flex:1;height:4px;background:var(--grey-border);border-radius:50px;transition:var(--transition)}.ps-dot.done{background:var(--yellow)}.ps-dot.active{background:var(--yellow);opacity:.6}
+.step-card{background:var(--white);border-radius:var(--radius-lg);border:1px solid var(--grey-border);box-shadow:var(--shadow-md);padding:28px 24px;display:none;animation:slideIn .35s cubic-bezier(.4,0,.2,1)}.step-card.active{display:block}@keyframes slideIn{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:translateX(0)}}@keyframes slideBack{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:translateX(0)}}.step-card.back-anim{animation:slideBack .35s cubic-bezier(.4,0,.2,1)}.step-heading{font-size:20px;font-weight:800;color:var(--black);margin-bottom:5px}.step-sub{font-size:13.5px;color:var(--grey-text);margin-bottom:22px}.step-nav{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}.back-btn{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--grey-text);background:var(--grey-light);padding:8px 14px;border-radius:50px;transition:var(--transition);min-height:36px}.back-btn:hover{color:var(--black);background:var(--grey-border)}
+.cat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.cat-card{background:var(--grey-light);border:2px solid var(--grey-border);border-radius:var(--radius-md);padding:0 0 16px;text-align:center;cursor:pointer;transition:all var(--transition);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:10px;min-height:220px;overflow:hidden}.cat-card:hover{border-color:var(--yellow);background:var(--yellow-light);transform:translateY(-3px);box-shadow:var(--shadow-sm)}.cat-card.selected{border-color:var(--yellow);background:var(--yellow-light);box-shadow:0 0 0 3px rgba(234,169,17,.2)}.cat-icon{width:100%;height:160px;background:var(--grey-border);display:flex;align-items:center;justify-content:center;overflow:hidden;flex-shrink:0}.cat-icon img{width:100%;height:100%!important;object-fit:cover;object-position:center top;display:block;transition:transform .4s ease}.cat-card:hover .cat-icon img{transform:scale(1.05)}.cat-label{font-size:13px;font-weight:700;line-height:1.2;color:var(--black)}.cat-sub{font-size:11px;color:var(--grey-text);padding:0 10px;line-height:1.4}
+.concern-search{display:flex;align-items:center;gap:10px;background:var(--grey-light);border:1.5px solid var(--grey-border);border-radius:var(--radius-sm);padding:12px 16px;margin-bottom:18px;transition:var(--transition)}.concern-search:focus-within{border-color:var(--yellow);background:var(--white)}.concern-search svg{color:var(--grey-text);flex-shrink:0}.concern-search input{background:none;font-size:14px;color:var(--black);flex:1;font-weight:500;width:100%}.concern-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.concern-card{background:var(--grey-light);border:1.5px solid var(--grey-border);border-radius:var(--radius-sm);padding:13px 14px;cursor:pointer;transition:all var(--transition);display:flex;align-items:center;gap:10px;font-size:13.5px;font-weight:600}.concern-card:hover,.concern-card.selected{border-color:var(--yellow);background:var(--yellow-light)}.concern-card.selected{box-shadow:0 0 0 2px rgba(234,169,17,.25)}.concern-dot{width:8px;height:8px;background:var(--grey-border);border-radius:50%;flex-shrink:0;transition:var(--transition)}.concern-card.selected .concern-dot,.concern-card:hover .concern-dot{background:var(--yellow)}
+.pill-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.pill-card{background:var(--grey-light);border:2px solid var(--grey-border);border-radius:50px;padding:14px 16px;text-align:center;cursor:pointer;transition:all var(--transition);font-size:14px;font-weight:600;min-height:52px;display:flex;align-items:center;justify-content:center;gap:8px}.pill-card:hover{border-color:var(--yellow);background:var(--yellow-light)}.pill-card.selected{border-color:var(--yellow);background:var(--yellow);color:var(--black);box-shadow:0 4px 12px rgba(234,169,17,.3)}
+.expert-card{background:linear-gradient(135deg,#FFFDF5 0%,var(--white) 100%);border:1px solid var(--yellow-light);border-radius:var(--radius-lg);padding:24px;margin-bottom:20px}.expert-top{display:flex;align-items:flex-start;gap:16px;margin-bottom:18px}.expert-avatar-wrap{position:relative;flex-shrink:0}.expert-avatar{width:80px;height:80px;background:linear-gradient(135deg,var(--yellow) 0%,#F5C842 100%);border-radius:22px;display:flex;align-items:center;justify-content:center;overflow:hidden;flex-shrink:0;box-shadow:0 4px 16px rgba(234,169,17,.35)}.expert-avatar img{width:100%;height:100%!important;object-fit:cover;object-position:center top;border-radius:22px}.expert-verified{position:absolute;bottom:-4px;right:-4px;width:22px;height:22px;background:#22c55e;border-radius:50%;display:flex;align-items:center;justify-content:center;border:2px solid var(--white);font-size:11px}.expert-info{flex:1}.expert-name{font-size:18px;font-weight:800;line-height:1.1;margin-bottom:3px}.expert-title{font-size:13px;color:var(--grey-text);font-weight:500;margin-bottom:8px}.expert-rating{display:flex;align-items:center;gap:6px}.expert-rating .stars{font-size:13px;color:var(--yellow);letter-spacing:-1px}.expert-rating .rat-text{font-size:12px;font-weight:600;color:var(--grey-text)}.expert-desc{font-size:13.5px;color:var(--grey-text);line-height:1.65;margin-bottom:18px;padding-bottom:18px;border-bottom:1px solid var(--grey-border)}.expert-badges{display:flex;flex-wrap:wrap;gap:8px}.e-badge{font-size:12px;font-weight:600;padding:6px 13px;border-radius:50px;background:var(--white);border:1.5px solid var(--grey-border);display:flex;align-items:center;gap:5px}
+.summary-box{background:var(--grey-light);border:1px solid var(--grey-border);border-radius:var(--radius-md);padding:16px 18px;margin-bottom:22px}.summary-box h4{font-size:13px;font-weight:700;color:var(--grey-text);text-transform:uppercase;letter-spacing:.5px;margin-bottom:12px}.summary-row{display:flex;justify-content:space-between;align-items:center;padding:6px 0;font-size:13.5px;border-bottom:1px solid var(--grey-border)}.summary-row:last-child{border-bottom:none}.summary-row .label{color:var(--grey-text);font-weight:500}.summary-row .value{font-weight:700;color:var(--black);text-align:right}
+.form-grid{display:grid;grid-template-columns:1fr;gap:14px}.form-grid.two-col{grid-template-columns:1fr 1fr}.field-wrap{display:flex;flex-direction:column;gap:6px}.field-label{font-size:13px;font-weight:600;color:var(--black)}.field-label .req{color:#ef4444}.field-input{background:var(--grey-light);border:1.5px solid var(--grey-border);border-radius:var(--radius-sm);padding:13px 16px;font-size:15px;color:var(--black);transition:var(--transition);min-height:50px;width:100%;font-weight:500;-webkit-appearance:none;appearance:none}.field-input:focus{border-color:var(--yellow);background:var(--white);box-shadow:0 0 0 3px rgba(234,169,17,.15)}.field-input.error{border-color:#ef4444;background:#fff5f5}.field-error{font-size:12px;color:#ef4444;font-weight:500;display:none}.field-error.show{display:block}textarea.field-input{resize:vertical;min-height:90px}
+.voice-note-box{background:var(--grey-light);border:1.5px dashed var(--grey-border);border-radius:var(--radius-md);padding:18px;margin-top:6px}.voice-note-title{font-size:13px;font-weight:700;margin-bottom:12px;display:flex;align-items:center;gap:7px}.voice-btns{display:flex;gap:10px;margin-bottom:8px;flex-wrap:wrap}.voice-btn{font-size:13px;font-weight:600;padding:9px 18px;border-radius:50px;min-height:40px;transition:var(--transition)}.voice-btn.start{background:var(--black);color:var(--white)}.voice-btn.stop{background:var(--grey-border);color:var(--black)}.voice-hint{font-size:11.5px;color:var(--grey-text)}
+.payment-card{background:var(--black);border-radius:var(--radius-lg);padding:28px 24px;color:var(--white);margin-bottom:22px;position:relative;overflow:hidden}.payment-card:before{content:'';position:absolute;top:-40px;right:-40px;width:180px;height:180px;background:rgba(234,169,17,.1);border-radius:50%}.pay-label{font-size:13px;color:#999;font-weight:500;margin-bottom:6px}.pay-price-row{display:flex;align-items:baseline;gap:10px;margin-bottom:8px}.pay-price{font-size:48px;font-weight:800;color:var(--yellow);line-height:1}.pay-original{font-size:18px;color:#666;text-decoration:line-through}.pay-saving{font-size:12px;font-weight:600;background:rgba(34,197,94,.2);color:#4ade80;padding:3px 10px;border-radius:50px}.pay-note{font-size:12.5px;color:#aaa;line-height:1.6;margin-top:12px;padding-top:12px;border-top:1px solid #222}.pay-after{font-size:12.5px;color:var(--grey-text);text-align:center;margin:12px 0;line-height:1.5}
+.success-screen{display:none;text-align:center;padding:20px 0;animation:fadeIn .4s ease}.success-screen.show{display:block}@keyframes fadeIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}.success-icon{width:80px;height:80px;background:linear-gradient(135deg,#22c55e 0%,#16a34a 100%);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:38px;margin:0 auto 20px;box-shadow:0 8px 24px rgba(34,197,94,.35)}.success-title{font-size:22px;font-weight:800;margin-bottom:8px}.success-sub{font-size:14px;color:var(--grey-text);margin-bottom:24px;line-height:1.6}.booking-id-box{background:var(--grey-light);border:1.5px solid var(--grey-border);border-radius:var(--radius-md);padding:16px 20px;margin-bottom:20px;text-align:left}.bid-label{font-size:11px;font-weight:700;color:var(--grey-text);text-transform:uppercase;letter-spacing:.5px;margin-bottom:4px}.bid-value{font-size:22px;font-weight:800;color:var(--yellow);letter-spacing:1px}.bid-detail{font-size:13px;color:var(--grey-text);margin-top:4px}.wa-btn{display:flex;align-items:center;justify-content:center;gap:10px;background:#25D366;color:var(--white);font-weight:700;font-size:15px;padding:16px 28px;border-radius:50px;min-height:54px;width:100%;transition:var(--transition);box-shadow:0 4px 16px rgba(37,211,102,.35)}.wa-btn:hover{background:#1ebe5b;transform:translateY(-1px)}
+.fade-up{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}.fade-up.visible{opacity:1;transform:translateY(0)}#step-3{display:none!important}.sticky-cta{display:none!important}
+@media (min-width:768px){.cat-grid{grid-template-columns:repeat(3,1fr);gap:16px}.concern-grid{gap:12px}.pill-grid{grid-template-columns:repeat(3,1fr)}.form-grid.two-col{grid-template-columns:1fr 1fr}}
+@media (max-width:767px){.devriz-astra-home .container{padding-left:12px!important;padding-right:12px!important}.consult-section{padding:34px 0 45px}.step-card{padding:20px 14px;border-radius:20px}.step-heading{font-size:18px}.cat-grid{gap:8px}.cat-card{min-height:155px;border-radius:16px}.cat-icon{height:105px}.cat-label{font-size:12.5px}.cat-sub{font-size:10.5px}.concern-grid{grid-template-columns:1fr 1fr;gap:8px}.concern-card{font-size:12.5px;padding:11px 10px}.pill-grid{grid-template-columns:1fr}.section-title{font-size:20px}.section-sub{font-size:13px}.progress-bar-wrap{padding:14px 16px}.field-input{font-size:14px;padding:12px 14px}.payment-card{padding:22px 18px}.pay-price{font-size:40px}.expert-card{padding:18px}.expert-top{gap:12px}.expert-avatar{width:68px;height:68px}}
+@media (max-width:359px){.cat-grid{gap:7px}.cat-card{min-height:142px}.cat-icon{height:95px}.concern-card{font-size:12px;padding:10px 8px}}
+</style>
+
+<section class="consult-section" id="consult-section">
+  <div class="container">
+    <div class="consult-header fade-up">
+      <span class="section-tag">Book Consultation</span>
+      <h2 class="section-title">Your Expert Consultation — <span style="color:var(--yellow)">₹49</span></h2>
+      <p class="section-sub">6 simple steps. Takes less than 3 minutes. Get expert guidance today.</p>
+    </div>
+
+    <div class="consult-wrap">
+      <div class="step-card active fade-up" id="step-1">
+        <div class="step-heading">What do you need help with?</div>
+        <p class="step-sub">Select one category. Next step will open automatically.</p>
+        <div class="cat-grid">
+          <div class="cat-card" data-cat="Skin" onclick="selectCategory('Skin',this)">
+            <div class="cat-icon"><img src="https://devrizhealthcare.com/wp-content/uploads/2026/05/Skin.jpg" alt="Skin"></div>
+            <div class="cat-label">Skin</div><div class="cat-sub">Acne, Pigmentation & more</div>
+          </div>
+          <div class="cat-card" data-cat="Hair" onclick="selectCategory('Hair',this)">
+            <div class="cat-icon"><img src="https://devrizhealthcare.com/wp-content/uploads/2026/05/Hair.jpg" alt="Hair"></div>
+            <div class="cat-label">Hair</div><div class="cat-sub">Hair Fall, Dandruff & more</div>
+          </div>
+          <div class="cat-card" data-cat="Body" onclick="selectCategory('Body',this)">
+            <div class="cat-icon"><img src="https://devrizhealthcare.com/wp-content/uploads/2026/05/Body.jpg" alt="Body"></div>
+            <div class="cat-label">Body</div><div class="cat-sub">Tanning, Stretch Marks & more</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="step-card" id="step-2">
+        <div class="step-nav"><button class="back-btn" onclick="goBack()">← Back</button><span style="font-size:12px;color:var(--grey-text);font-weight:600" id="step2-cat-label"></span></div>
+        <div class="step-heading">Select your concern</div>
+        <p class="step-sub">Choose your main concern.</p>
+        <div class="concern-search"><span>🔍</span><input type="text" id="concern-search-input" placeholder="Search your concern" oninput="filterConcerns(this.value)"></div>
+        <div class="concern-grid" id="concern-grid"></div>
+      </div>
+
+      <div class="step-card" id="step-4">
+        <div class="step-nav"><button class="back-btn" onclick="goBack()">← Back</button></div>
+        <div class="step-heading">How long have you had this concern?</div>
+        <p class="step-sub">This helps our expert understand your case better.</p>
+        <div class="pill-grid">
+          <div class="pill-card" onclick="selectPill(this,'duration')">Less than 1 month</div>
+          <div class="pill-card" onclick="selectPill(this,'duration')">1–3 months</div>
+          <div class="pill-card" onclick="selectPill(this,'duration')">3–6 months</div>
+          <div class="pill-card" onclick="selectPill(this,'duration')">6–12 months</div>
+          <div class="pill-card" onclick="selectPill(this,'duration')">1 year+</div>
+          <div class="pill-card" onclick="selectPill(this,'duration')">3 years+</div>
+        </div>
+      </div>
+
+      <div class="step-card" id="step-5">
+        <div class="step-nav"><button class="back-btn" onclick="goBack()">← Back</button></div>
+        <div class="step-heading">Consultation Expert</div>
+        <p class="step-sub">Review expert details, then continue booking.</p>
+        <div class="expert-card">
+          <div class="expert-top">
+            <div class="expert-avatar-wrap">
+              <div class="expert-avatar"><img src="https://devrizhealthcare.com/wp-content/uploads/2026/05/Amy-alia-mam-scaled.jpg" alt="Amy Alia"></div>
+              <div class="expert-verified">✓</div>
+            </div>
+            <div class="expert-info">
+              <div class="expert-name">Amy Alia</div>
+              <div class="expert-title">Senior Cosmetologist</div>
+              <div class="expert-rating"><span class="stars">★★★★★</span><span class="rat-text">5.0 · 10,000+ reviews</span></div>
+            </div>
+          </div>
+          <p class="expert-desc">I am your cosmetology expert, here to understand your concern and guide you with clear, personalized consultation support for skin, hair and body concerns.</p>
+          <div class="expert-badges">
+            <span class="e-badge">⭐ 15+ Years Experience</span>
+            <span class="e-badge">👥 1 Million+ Happy Customers</span>
+            <span class="e-badge">🛡 Skin • Hair • Body</span>
+            <span class="e-badge">💬 Consultation First</span>
+          </div>
+        </div>
+        <button class="btn-primary" style="width:100%" onclick="goToStep(6)">Continue to Booking Form →</button>
+      </div>
+
+      <div class="step-card" id="step-6">
+        <div class="step-nav"><button class="back-btn" onclick="goBack()">← Back</button></div>
+        <div class="step-heading">Fill form & book consultation</div>
+        <p class="step-sub">Enter patient details, add notes if needed, then pay and book.</p>
+        <div class="summary-box" id="form-summary">
+          <h4>Your Selection</h4>
+          <div class="summary-row"><span class="label">Category</span><span class="value" id="sum-cat">—</span></div>
+          <div class="summary-row"><span class="label">Concern</span><span class="value" id="sum-concern">—</span></div>
+          <div class="summary-row"><span class="label">Duration</span><span class="value" id="sum-duration">—</span></div>
+        </div>
+        <div class="form-grid" id="patient-form">
+          <div class="field-wrap"><label class="field-label">Full Name <span class="req">*</span></label><input type="text" id="f-name" class="field-input" placeholder="Enter your full name"><span class="field-error" id="err-name">Please enter your full name.</span></div>
+          <div class="field-wrap"><label class="field-label">Mobile Number <span class="req">*</span></label><input type="tel" id="f-mobile" class="field-input" placeholder="10-digit mobile number" maxlength="10"><span class="field-error" id="err-mobile">Enter a valid 10-digit mobile number.</span></div>
+          <div class="form-grid two-col" style="gap:14px">
+            <div class="field-wrap"><label class="field-label">Age <span class="req">*</span></label><input type="number" id="f-age" class="field-input" placeholder="Your age" min="5" max="100"><span class="field-error" id="err-age">Please enter your age.</span></div>
+            <div class="field-wrap"><label class="field-label">City <span class="req">*</span></label><input type="text" id="f-city" class="field-input" placeholder="Your city"><span class="field-error" id="err-city">Please enter your city.</span></div>
+          </div>
+          <div class="form-grid two-col" style="gap:14px">
+            <div class="field-wrap"><label class="field-label">Gender</label><select id="f-gender" class="field-input"><option value="">Select gender</option><option>Male</option><option>Female</option><option>Other</option></select></div>
+            <div class="field-wrap"><label class="field-label">Preferred Time</label><select id="f-time" class="field-input"><option value="">Anytime</option><option>Morning</option><option>Afternoon</option><option>Evening</option></select></div>
+          </div>
+          <div class="field-wrap"><label class="field-label">Extra Notes</label><textarea id="f-notes" class="field-input" placeholder="Example: acne since 3 months, pigmentation after sun exposure, hair fall since 6 months, etc." rows="3"></textarea></div>
+          <div class="voice-note-box">
+            <div class="voice-note-title">🎙 Voice Note <span style="font-size:11px;color:var(--grey-text);font-weight:400">(Optional)</span></div>
+            <div class="voice-btns"><button type="button" class="voice-btn start" id="voiceStartBtn" onclick="startVoiceRecording()">▶ Start Record</button><button type="button" class="voice-btn stop" id="voiceStopBtn" onclick="stopVoiceRecording()" disabled>■ Stop Record</button></div>
+            <p class="voice-hint">Voice note is optional. Max 45 seconds recommended.</p>
+          </div>
+        </div>
+        <div style="margin-top:22px"><button class="btn-primary" style="width:100%;font-size:16px" onclick="validateAndProceed()">Continue to Payment →</button></div>
+      </div>
+
+      <div class="step-card" id="step-7">
+        <div class="step-nav"><button class="back-btn" onclick="goBack()">← Back</button></div>
+        <div class="step-heading">Pay ₹49 & Book Consultation</div>
+        <p class="step-sub">Secure payment. Instant confirmation.</p>
+        <div class="payment-card">
+          <div class="pay-label">Consultation Fee</div>
+          <div class="pay-price-row"><div class="pay-price">₹49</div><div class="pay-original">₹499</div><span class="pay-saving">Save 90%</span></div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:14px">
+            <span style="background:rgba(255,255,255,.1);color:#fff;font-size:11.5px;font-weight:600;padding:5px 12px;border-radius:50px">🔒 Secure Payment</span>
+            <span style="background:rgba(255,255,255,.1);color:#fff;font-size:11.5px;font-weight:600;padding:5px 12px;border-radius:50px">⚡ Instant Confirmation</span>
+            <span style="background:rgba(255,255,255,.1);color:#fff;font-size:11.5px;font-weight:600;padding:5px 12px;border-radius:50px">💬 WhatsApp Support</span>
+          </div>
+          <div class="pay-note">Your consultation request will be submitted first. After payment, our team will verify and generate your consultation ticket.</div>
+        </div>
+        <button class="btn-primary" style="width:100%;font-size:16px" id="rzp-pay-btn" onclick="openRazorpay()">🔒 Pay ₹49 & Book Consultation</button>
+      </div>
+
+      <div class="success-screen" id="success-screen">
+        <div class="success-icon">✓</div>
+        <div class="success-title">Consultation Booked!</div>
+        <p class="success-sub">Consultation request submitted successfully.<br>Our team will contact you shortly on WhatsApp.</p>
+        <div class="booking-id-box"><div class="bid-label">Booking ID</div><div class="bid-value" id="booking-id-display">—</div><div class="bid-detail" id="booking-detail">—</div></div>
+        <button class="wa-btn" id="wa-btn" onclick="openWhatsApp()">Send Booking Details on WhatsApp</button>
+        <button class="btn-outline" style="width:100%;margin-top:12px" onclick="resetConsultation()">Book Another Consultation</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+<script>
+// ══════════════════════════════════════════════════════
+//  ⚙️  FILL IN ONLY THESE 2 LINES — NOTHING ELSE
+// ══════════════════════════════════════════════════════
+const RAZORPAY_KEY_ID = "rzp_test_StV9sf9pnhuECW";      // Razorpay Dashboard → API Keys → Key ID
+const GAS_URL         = "https://script.google.com/macros/s/AKfycbwLnX5cUDiVqfphzQmQobdsLgIMYCAqYGLDo17LcoTWr0rvVgEiEyXiqwjPpUtAWjnl8Q/exec"; // paste your new GAS deployment URL
+// ══════════════════════════════════════════════════════
+const WA_NUMBER = "+917703882098";
+
+const concerns={Skin:["Acne","Pigmentation","Dark Spots","Melasma","Under-eye Circles","Open Pores","Tanning","Dryness","Dull Skin","Uneven Tone"],Hair:["Hair Fall","Dandruff","Hair Thinning","Scalp Itching","Dry Hair","Oily Scalp","Premature Greying","Hair Growth Concern"],Body:["Body Acne","Body Tanning","Stretch Marks","Dark Neck","Dark Underarms","Body Pigmentation","Rough Skin","Ingrown Hair"]};
+let currentStep=1;let formData={category:'',concern:'',severity:'Not Asked',duration:'',name:'',mobile:'',age:'',city:'',gender:'',preferredTime:'',notes:''};
+function loadState(){try{const saved=localStorage.getItem('devriz_form');if(saved)formData={...formData,...JSON.parse(saved)}}catch(e){}}
+function saveState(){try{localStorage.setItem('devriz_form',JSON.stringify(formData))}catch(e){}}
+loadState();
+function goToStep(n,back=false){const current=document.getElementById('step-'+currentStep);const next=document.getElementById('step-'+n);if(!next)return;if(current)current.classList.remove('active','back-anim');next.classList.remove('back-anim');if(back)next.classList.add('back-anim');next.classList.add('active');currentStep=n;saveState();document.getElementById('success-screen').classList.remove('show');setTimeout(()=>{document.getElementById('consult-section').scrollIntoView({behavior:'smooth',block:'start'})},50)}
+function goBack(){if(currentStep===4){goToStep(2,true);return}if(currentStep>1)goToStep(currentStep-1,true)}
+function updateProgress(step){}
+function selectCategory(cat,el){document.querySelectorAll('.cat-card').forEach(c=>c.classList.remove('selected'));el.classList.add('selected');formData.category=cat;formData.concern='';saveState();setTimeout(()=>{buildConcerns(cat);document.getElementById('step2-cat-label').textContent=cat+' Concerns';goToStep(2)},300)}
+function buildConcerns(cat,filter=''){const grid=document.getElementById('concern-grid');const list=concerns[cat]||[];const filtered=filter?list.filter(c=>c.toLowerCase().includes(filter.toLowerCase())):list;grid.innerHTML=filtered.map(c=>`<div class="concern-card ${formData.concern===c?'selected':''}" onclick="selectConcern('${c}',this)"><span class="concern-dot"></span>${c}</div>`).join('')}
+function filterConcerns(val){buildConcerns(formData.category,val)}
+function selectConcern(concern,el){document.querySelectorAll('.concern-card').forEach(c=>c.classList.remove('selected'));el.classList.add('selected');formData.concern=concern;saveState();setTimeout(()=>goToStep(4),250)}
+function selectPill(el,field){const parent=el.parentElement;parent.querySelectorAll('.pill-card').forEach(p=>p.classList.remove('selected'));el.classList.add('selected');formData[field]=el.textContent.trim();saveState();setTimeout(()=>{if(field==='duration')goToStep(5)},300)}
+function validateAndProceed(){let valid=true;const checks=[{id:'f-name',err:'err-name',fn:v=>v.trim().length>=2},{id:'f-mobile',err:'err-mobile',fn:v=>/^\d{10}$/.test(v.trim())},{id:'f-age',err:'err-age',fn:v=>v>0&&v<=120},{id:'f-city',err:'err-city',fn:v=>v.trim().length>=2}];checks.forEach(({id,err,fn})=>{const inp=document.getElementById(id);const errEl=document.getElementById(err);if(!fn(inp.value)){inp.classList.add('error');errEl.classList.add('show');valid=false}else{inp.classList.remove('error');errEl.classList.remove('show')}});if(!valid){document.getElementById('f-name').scrollIntoView({behavior:'smooth',block:'center'});return}formData.name=document.getElementById('f-name').value.trim();formData.mobile=document.getElementById('f-mobile').value.trim();formData.age=document.getElementById('f-age').value.trim();formData.city=document.getElementById('f-city').value.trim();formData.gender=document.getElementById('f-gender').value;formData.preferredTime=document.getElementById('f-time').value;formData.notes=document.getElementById('f-notes').value.trim();saveState();updateSummaryBox();goToStep(7)}
+function updateSummaryBox(){if(document.getElementById('sum-cat'))document.getElementById('sum-cat').textContent=formData.category||'—';if(document.getElementById('sum-concern'))document.getElementById('sum-concern').textContent=formData.concern||'—';if(document.getElementById('sum-duration'))document.getElementById('sum-duration').textContent=formData.duration||'—'}
+let devrizMediaRecorder=null,devrizAudioChunks=[],devrizVoiceBlob=null,devrizVoiceTimer=null;
+async function startVoiceRecording(){const startBtn=document.getElementById('voiceStartBtn'),stopBtn=document.getElementById('voiceStopBtn'),hint=document.querySelector('.voice-hint');if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){alert('Voice recording is not supported in this browser.');return}try{const stream=await navigator.mediaDevices.getUserMedia({audio:true});devrizAudioChunks=[];devrizMediaRecorder=new MediaRecorder(stream);devrizMediaRecorder.ondataavailable=e=>{if(e.data&&e.data.size>0)devrizAudioChunks.push(e.data)};devrizMediaRecorder.onstop=function(){devrizVoiceBlob=new Blob(devrizAudioChunks,{type:'audio/webm'});const audioUrl=URL.createObjectURL(devrizVoiceBlob);if(hint)hint.innerHTML='Voice note recorded successfully.<audio controls src="'+audioUrl+'" style="width:100%;margin-top:8px;"></audio>';stream.getTracks().forEach(track=>track.stop())};devrizMediaRecorder.start();if(startBtn){startBtn.disabled=true;startBtn.textContent='🎙 Recording...'}if(stopBtn){stopBtn.disabled=false;stopBtn.textContent='■ Stop Record'}if(hint)hint.textContent='Recording started. Speak clearly. Auto stop in 45 seconds.';devrizVoiceTimer=setTimeout(stopVoiceRecording,45000)}catch(error){alert('Microphone permission denied or unavailable.');console.error(error)}}
+function stopVoiceRecording(){const startBtn=document.getElementById('voiceStartBtn'),stopBtn=document.getElementById('voiceStopBtn');if(devrizVoiceTimer){clearTimeout(devrizVoiceTimer);devrizVoiceTimer=null}if(devrizMediaRecorder&&devrizMediaRecorder.state!=='inactive')devrizMediaRecorder.stop();if(startBtn){startBtn.disabled=false;startBtn.textContent='▶ Start Record'}if(stopBtn){stopBtn.disabled=true;stopBtn.textContent='■ Stop Record'}}
+
+// ── STEP 1: Call GAS to create Razorpay order, then open popup ───────────────
+async function openRazorpay(){
+  const btn=document.getElementById('rzp-pay-btn');
+  btn.disabled=true;
+  btn.textContent='⏳ Preparing Payment...';
+  try{
+    // Ask GAS to create a Razorpay order — amount locked at ₹49 server-side
+    const res=await fetch(GAS_URL,{
+      method:'POST',
+      headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify({action:'createOrder'})
+    });
+    const order=await res.json();
+    if(!order.success||!order.orderId){
+      alert('Could not start payment. Please try again.');
+      btn.disabled=false;btn.textContent='🔒 Pay ₹49 & Book Consultation';
+      return;
+    }
+    // Open Razorpay popup with the real order_id from server
+    const options={
+      key:RAZORPAY_KEY_ID,
+      amount:order.amount,
+      currency:order.currency,
+      order_id:order.orderId,            // ← real order_id, needed for HMAC verification
+      name:'Devriz Healthcare',
+      description:'Expert Consultation — ₹49',
+      prefill:{name:formData.name,contact:formData.mobile},
+      theme:{color:'#EAA911'},
+      handler:async function(response){
+        btn.textContent='🔒 Verifying & Booking...';
+        await verifyAndBook(response);   // ← send all 3 components to GAS
+      },
+      modal:{
+        ondismiss:function(){btn.disabled=false;btn.textContent='🔒 Pay ₹49 & Book Consultation';}
+      }
+    };
+    const rzp=new Razorpay(options);
+    rzp.on('payment.failed',function(r){
+      alert('Payment failed: '+r.error.description);
+      btn.disabled=false;btn.textContent='🔒 Pay ₹49 & Book Consultation';
+    });
+    rzp.open();
+  }catch(err){
+    console.error('openRazorpay error:',err);
+    alert('Could not connect. Please check internet and try again.');
+    btn.disabled=false;btn.textContent='🔒 Pay ₹49 & Book Consultation';
+  }
+}
+
+// ── STEP 2: Send all 3 Razorpay components to GAS for HMAC verification ──────
+// GAS verifies signature, generates ticket, writes to sheet, returns ticketId
+// Fake users have no valid signature → GAS rejects → no ticket ever issued
+async function verifyAndBook(response){
+  const btn=document.getElementById('rzp-pay-btn');
+  try{
+    const payload={
+      action:'verifyPayment',
+      razorpay_order_id:  response.razorpay_order_id,
+      razorpay_payment_id:response.razorpay_payment_id,
+      razorpay_signature: response.razorpay_signature,
+      category:      formData.category||'',
+      concern:       formData.concern||'',
+      duration:      formData.duration||'',
+      fullName:      formData.name||'',
+      mobile:        formData.mobile||'',
+      age:           formData.age||'',
+      city:          formData.city||'',
+      gender:        formData.gender||'',
+      preferredTime: formData.preferredTime||'',
+      notes:         formData.notes||'',
+      sourcePage:    window.location.href
+    };
+    const res=await fetch(GAS_URL,{
+      method:'POST',
+      headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify(payload)
+    });
+    const data=await res.json();
+    if(data.success&&data.ticketId){
+      formData.bookingId=data.ticketId;
+      saveState();
+      showSuccess(data.ticketId);
+    }else{
+      alert('Verification failed. Contact support with Payment ID: '+response.razorpay_payment_id);
+      btn.disabled=false;btn.textContent='🔒 Pay ₹49 & Book Consultation';
+    }
+  }catch(err){
+    console.error('verifyAndBook error:',err);
+    alert('Booking error. Your payment went through. Contact us with Payment ID: '+response.razorpay_payment_id);
+    btn.disabled=false;btn.textContent='🔒 Pay ₹49 & Book Consultation';
+  }
+}
+
+function showSuccess(bookingId){document.getElementById('step-7').classList.remove('active');const ss=document.getElementById('success-screen');ss.classList.add('show');document.getElementById('booking-id-display').textContent=bookingId;document.getElementById('booking-detail').textContent=`${formData.name} · ${formData.category} – ${formData.concern}`;ss.scrollIntoView({behavior:'smooth',block:'start'})}
+function openWhatsApp(){const msg=encodeURIComponent('Hello Devriz Healthcare, I have booked my ₹49 consultation. My Booking ID is '+formData.bookingId+'. My concern is '+formData.category+' - '+formData.concern+'.');window.open('https://wa.me/'+WA_NUMBER.replace(/\D/g,'')+'?text='+msg,'_blank')}
+function resetConsultation(){formData={category:'',concern:'',severity:'Not Asked',duration:'',name:'',mobile:'',age:'',city:'',gender:'',preferredTime:'',notes:''};localStorage.removeItem('devriz_form');document.getElementById('success-screen').classList.remove('show');document.querySelectorAll('.step-card').forEach(c=>c.classList.remove('active'));document.getElementById('step-1').classList.add('active');document.querySelectorAll('.cat-card,.concern-card,.pill-card').forEach(c=>c.classList.remove('selected'));currentStep=1;scrollToConsult()}
+function scrollToConsult(){document.getElementById('consult-section').scrollIntoView({behavior:'smooth',block:'start'})}
+document.querySelectorAll('.field-input').forEach(inp=>{inp.addEventListener('input',function(){this.classList.remove('error');const errId='err-'+this.id.replace('f-','');const errEl=document.getElementById(errId);if(errEl)errEl.classList.remove('show')})});
+const fadeEls=document.querySelectorAll('.fade-up');const fadeObserver=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');fadeObserver.unobserve(e.target)}})},{threshold:.12});fadeEls.forEach(el=>fadeObserver.observe(el));
+if(formData.category){buildConcerns(formData.category);updateSummaryBox()}
+</script>
+</div>
